@@ -1,0 +1,58 @@
+/* ----------- ESTILO GENERAL ----------- */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  background: #0f0f0f;
+  color: #ffffff;
+}
+
+/* ----------- HEADER ----------- */
+header {
+  background: linear-gradient(45deg, #ff0050, #00f2ea);
+  padding: 35px;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  font-weight: 800;
+}
+
+header p {
+  margin: 5px 0 0;
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* ----------- CONTENEDOR ----------- */
+.container {
+  max-width: 850px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* ----------- TARJETAS ----------- */
+.card {
+  background: #1b1b1b;
+  padding: 25px;
+  margin-top: 25px;
+  border-radius: 14px;
+  box-shadow: 0 6px 25px rgba(255,0,80,0.15);
+  border: 1px solid rgba(255,255,255,0.05);
+  animation: fadeIn 0.4s ease;
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 1.9rem;
+  color: #00f2ea;
+  text-shadow: 0 0 8px rgba(0,242,234,0.4);
+}
+
+/* ----------- BOTONES ----------- */
+.button {
+  display: inline-block;
+  padd
